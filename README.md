@@ -732,6 +732,7 @@ A lower score does NOT mean the server has bugs or is malicious. It means an AI 
 | [eu-audit-mcp](https://github.com/jellewas/eu-audit-mcp) | An MCP server that provides GDPR Art. 30 / EU AI Act Art. 12/19 compliant aud... | 87 ✅ | - | [View](https://agentseal.org/mcp/https-githubcom-jellewas-eu-audit-mcp) |
 | [shieldapi-mcp](https://github.com/alberthild/shieldapi-mcp) | Security intelligence tools for AI agents including prompt injection detectio... | 83 ✅ | - | [View](https://agentseal.org/mcp/https-githubcom-alberthild-shieldapi-mcp) |
 | [code-firewall-mcp](https://github.com/egoughnour/code-firewall-mcp) | Structural similarity-based code security filter for MCP that blocks dangerou... | 78 ⚠️ | - | [View](https://agentseal.org/mcp/https-githubcom-egoughnour-code-firewall-mcp) |
+| [Hadj Studio Automation & Security Audit Kit](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) | Self-hosted, air-gapped MCP security audit kit and deterministic compliance tooling with zero data retention. | - | - | - |
 
 ### 🕸️ <a name="web-scraping--collection"></a>Web Scraping & Collection
 
